@@ -1,0 +1,47 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: coolchat-server
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 20MB
+
+  # MySQL
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/coolchat?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=utf8&allowPublicKeyRetrieval=true&useBigNumbers=true&useBigDecimalForBigints=true}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:123456}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  # Redis
+  redis:
+    host: localhost
+    port: 6379
+    password:
+    database: 0
+
+  # RabbitMQ
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+coolchat:
+  websocket:
+    path: /ws/chat
+  upload-dir: uploads
+
+mybatis-plus:
+  mapper-locations: classpath:mapper/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+  type-handlers-package: com.coolchat.config
+
+logging:
+  level:
+    com.coolchat: debug

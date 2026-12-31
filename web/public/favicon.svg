@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="64" height="64" role="img" aria-label="CoolChat">
+  <defs>
+    <linearGradient id="cc-bg" x1="72" y1="48" x2="440" y2="464" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.52" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#22b8cf"/>
+    </linearGradient>
+    <radialGradient id="cc-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(148 108) rotate(48) scale(320)">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cc-dot" x1="366" y1="226" x2="402" y2="262" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="120" fill="url(#cc-bg)"/>
+  <rect width="512" height="512" rx="120" fill="url(#cc-glow)"/>
+  <circle cx="430" cy="430" r="150" fill="#ffffff" opacity="0.08"/>
+  <circle cx="96" cy="96" r="90" fill="#ffffff" opacity="0.07"/>
+
+  <g transform="translate(0 -8)">
+    <path d="M152 313 L100 418 Q92 436 112 428 L214 366 Z" fill="#ffffff"/>
+    <path d="M344 178 A118 118 0 1 0 344 330" fill="none" stroke="#ffffff" stroke-width="64" stroke-linecap="round"/>
+  </g>
+
+  <circle cx="384" cy="246" r="20" fill="url(#cc-dot)"/>
+</svg>
